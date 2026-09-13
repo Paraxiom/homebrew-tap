@@ -1,8 +1,8 @@
 class Qssh < Formula
   desc "Post-quantum secure shell (Falcon/FN-DSA, SPHINCS+/SLH-DSA, ML-KEM)"
   homepage "https://github.com/Paraxiom/qssh"
-  url "https://github.com/Paraxiom/qssh/archive/refs/tags/v0.4.1.tar.gz"
-  sha256 "64058b792b19a57ba9ef54858ad610fd58b7e804e55b761c59e93cbb8dac8a96"
+  url "https://github.com/Paraxiom/qssh/archive/refs/tags/v0.4.2.tar.gz"
+  sha256 "b8b9b5687eecf1134a2725f1974ecbcf54d91e1eb9081a83f9b7a01ae92b46bf"
   license any_of: ["MIT", "Apache-2.0"]
   head "https://github.com/Paraxiom/qssh.git", branch: "main"
 
